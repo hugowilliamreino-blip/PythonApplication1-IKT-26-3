@@ -82,11 +82,11 @@ while True:
                 else:
                     nullid += 1
             print(f"Negatiivsete arvude arv: {negatiivsed}")
-            print(f"Negatiivsete arvude arv: {positiivsed}")
+            print(f"Positiivsete arvude arv: {positiivsed}")
             print(f"Nullid arv: {nullid}")
         except ValueError:
             print("Sisestatud väärtus ei ole arv.")
-    elif valik=="7"
+    elif valik=="7":
         #Väljastada ekraanile arvud, mis on K-ga jaguvad vahemikust [A, B].
         try:
             A = int(input("Sisesta arv A: "))
