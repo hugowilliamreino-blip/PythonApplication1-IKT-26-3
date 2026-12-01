@@ -87,6 +87,7 @@ while True:
         except ValueError:
             print("Sisestatud väärtus ei ole arv.")
     elif valik=="7":
+        #7
         #Väljastada ekraanile arvud, mis on K-ga jaguvad vahemikust [A, B].
         try:
             A = int(input("Sisesta arv A: "))
@@ -101,6 +102,24 @@ while True:
                     print(i)
         except ValueError:
             print("Sisestatud väärtus ei ole täisarv.")
+    elif valik=="8":
+        #8
+        #Koosta programm, mis prindib tollide ja sentimeetrite teisendustabeli
+        #(1 toll = 2,5 cm) väärtuste jaoks 1 kuni 20 tolli.
+        print("Tollid\tSentimeetrid")
+        print()
+        for toll in range(1, 21):
+            cm = toll * 2.5
+        print(f"{toll}\t{cm}")
+    elif valik=="9":
+        #9
+        #Panka pandi S eurot 3% intressiga.
+        #Määrata, kui suureks summa muutub N aasta järel.
+        S = float(input("Sisesta algsumma eurodes: "))
+        N = int(input("Sisesta aastate arv: "))
+        for i in range(N):
+            S = S * 1.03
+        print(f"Summa {N} aasta pärast on {S:.2f} eurot.")
     elif valik=="0":
         print("Väljun programmist.")
         break
