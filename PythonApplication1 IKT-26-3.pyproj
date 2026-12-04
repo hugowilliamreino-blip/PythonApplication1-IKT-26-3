@@ -22,6 +22,7 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="PythonApplication1_IKT_26_3.py" />
+    <Compile Include="Teema_4_List.py" />
     <Compile Include="Teeme_2_Valikud.py" />
     <Compile Include="Teeme_3_Kordused.py" />
     <Compile Include="Too_2_1.py" />
